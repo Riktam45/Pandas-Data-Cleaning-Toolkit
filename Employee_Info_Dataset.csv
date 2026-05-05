@@ -1,0 +1,51 @@
+EMPLOYEE ID,EMPLOYEE NAME,EMPLOYEE POSITION,SALARY,AGE,DEPARTMENT,HIRE DATE,GENDER
+EMP0001,Jennifer Peterson,Accountant,48697,55,Marketing,20-01-2016,Female
+EMP0002,Jessica Kim,Data Analyst,32777,59,Operations,24-03-2017,Female
+EMP0003,Adam Walker,Data Analyst,38169,48,Marketing,21-03-2017,Male
+EMP0004,Debra Haynes,Data Analyst,118370,58,Marketing,22-10-2020,Male
+EMP0005,Heather Rogers,Data Analyst,43350,46,Marketing,06-07-2016,Male
+EMP0006,Debbie Crawford,Data Analyst,115037,25,Finance,22-08-2020,Female
+EMP0007,Jacob Hayes,Data Analyst,65909,59,Operations,07-06-2018,Male
+EMP0008,Frank Vasquez,Project Manager,44339,35,Marketing,31-12-2018,Male
+EMP0009,Geoffrey Miller,Software Engineer,143862,39,IT,11-01-2020,Male
+EMP0010,Sarah Patel,Project Manager,39689,59,Marketing,25-12-2022,Female
+EMP0011,Jennifer Lewis,HR Manager,99409,41,Marketing,16-11-2023,Female
+EMP0012,Rodney Buchanan,HR Manager,31449,50,Finance,17-03-2017,Male
+EMP0013,Elizabeth Johnston,HR Manager,125813,60,Operations,07-08-2023,Female
+EMP0014,Raymond Salinas,Accountant,120496,34,HR,12-02-2019,Male
+EMP0015,Susan Bennett,HR Manager,52069,58,IT,14-12-2019,Female
+EMP0016,Rebecca Schroeder,HR Manager,113738,27,Finance,26-09-2020,Male
+EMP0017,Danny Robinson,Software Engineer,146502,42,Sales,14-02-2018,Male
+EMP0018,Danielle Jackson,Data Analyst,136760,55,HR,20-05-2017,Male
+EMP0019,Rachel Werner,Software Engineer,71778,30,Operations,09-12-2018,Male
+EMP0020,Mary Velez,HR Manager,112352,34,Sales,02-07-2020,Female
+EMP0021,Catherine Wright,Project Manager,31699,26,Marketing,16-11-2022,Female
+EMP0022,Betty Daniels,Accountant,41331,24,IT,05-11-2015,Female
+EMP0023,Mark Wilkinson,Sales Executive,55413,44,HR,02-04-2018,Male
+EMP0024,Corey Watson,Data Analyst,144120,57,HR,14-11-2024,Male
+EMP0025,Lisa Anderson,HR Manager,128572,48,HR,01-10-2015,Female
+EMP0026,Jeremy Adams,Software Engineer,141393,33,HR,20-05-2025,Male
+EMP0027,Jennifer Davidson,Data Analyst,111251,29,Operations,22-06-2019,Female
+EMP0028,Jesse Russell,Data Analyst,103759,36,HR,20-09-2017,Male
+EMP0029,Barbara Chambers,Software Engineer,84300,25,Finance,30-03-2021,Female
+EMP0030,David Harris,Data Analyst,42362,39,Sales,05-11-2022,Male
+EMP0031,Kelly Hubbard,Software Engineer,126780,60,Finance,29-12-2016,Female
+EMP0032,Ronald Carter,Sales Executive,103190,22,HR,25-11-2021,Male
+EMP0033,Rebecca Anderson,Project Manager,60760,55,Sales,24-03-2019,Female
+EMP0034,Kristopher White,Accountant,127614,43,Marketing,04-12-2019,Male
+EMP0035,Dave Palmer,Data Analyst,134661,29,IT,13-11-2024,Male
+EMP0036,Lisa Freeman,Software Engineer,51684,30,IT,16-03-2019,Female
+EMP0037,Angel Shelton,Project Manager,126077,60,Sales,31-12-2023,Female
+EMP0038,Jennifer Lee,Data Analyst,95245,37,Marketing,15-06-2022,Female
+EMP0039,John Anderson,Software Engineer,123260,22,HR,16-04-2019,Male
+EMP0040,Jonathan Casey,Accountant,145177,55,Sales,27-09-2022,Male
+EMP0041,Jeffrey Walker,Project Manager,116949,59,IT,09-09-2024,Male
+EMP0042,Brian Jackson,Accountant,48830,28,Sales,17-09-2017,Male
+EMP0043,Christine French,Software Engineer,32951,58,Marketing,28-02-2019,Female
+EMP0044,Jesus Dawson,Software Engineer,141387,54,Marketing,26-02-2025,Male
+EMP0045,Traci Hunter,Sales Executive,53731,32,Marketing,28-09-2017,Female
+EMP0046,Daniel Wilkerson,Data Analyst,145481,58,Finance,04-02-2017,Male
+EMP0047,Kevin Farrell,Data Analyst,60623,55,Sales,27-06-2022,Male
+EMP0048,Gwendolyn Martinez,Accountant,97870,35,Finance,11-03-2017,Male
+EMP0049,Darrell Huber,Sales Executive,91986,45,Sales,29-10-2018,Male
+EMP0050,Jonathan Buckley,HR Manager,64855,40,Operations,03-04-2022,Male
